@@ -33,44 +33,47 @@ angular.module("angular", [])
                 
                 
 				Id: 0,
-				Name: "Javier",
-				Photo: "man.png",
-				Quote: "El mar siempre tiene algo nuevo que ofrecer",
-				Age: 46,
-				Occupation: "Empresario de alquiler de locales y embarcaciones",
-				Family: "Casado y con dos hijos",
-				Location: "Málaga (Málaga, Puerto de Málaga)",
-				Character: "Tranquilo, trabajador y muy aficionado al mar y a la pesca",
+				Name: "Laura Martín",
+				Photo: "woman.png",
+				Quote: "Un negocio funciona mejor cuando la información está bien organizada.",
+				Age: 42,
+				Occupation: "Propietaria de un restaurante en Puerto Marina",
+				Family: "Casada y con un hijo",
+				Location: "Benalmádena (Málaga)",
+				Character: "Responsable, organizada, trabajadora y resolutiva",
 				PersonalityTraits: [
-					{ Name: "Introvertido/reservado Vs  Extrov/activo ", Value: 3 },
-					{ Name: "Realista/práctico  Vs    Intuición/imaginativo", Value: 5 },
-					{ Name: "Racional/analitico  Vs   Emocional/impulsivo", Value: 4 },
-					{ Name: "Flemático/apático  Vs   Colérico/visceral", Value: 2 }
+					{ Name: "Introvertido/reservado Vs Extrovertido/activo", Value: 3 },
+					{ Name: "Realista/práctico Vs Intuición/imaginativo", Value: 5 },
+					{ Name: "Racional/analítico Vs Emocional/impulsivo", Value: 4 },
+					{ Name: "Flemático/apático Vs Colérico/visceral", Value: 3 }
 				], 
+
 				Goals: [
-					"Ampliar su negocio de alquiler de locales y embarcaciones",
-					"Disfrutar de más tiempo para salir a pescar",
-					"Conseguir nuevos clientes mediante Internet"
+					"Dar mayor visibilidad a su restaurante en Internet",
+					"Mantener actualizada la información de su establecimiento",
+					"Recibir y gestionar las solicitudes de los clientes de forma sencilla"
 				],
+
 				Frustrations: [
-					"Le cuesta gestionar todas las reservas y alquileres de forma organizada",
-					"Pierde bastante tiempo contestando llamadas y mensajes",
-					"Le resulta complicado encontrar información sobre nuevos clientes y reservas"
+					"Pierde tiempo atendiendo consultas repetitivas por teléfono",
+					"Le cuesta mantener actualizada la información en diferentes plataformas",
+					"No dispone de una herramienta sencilla para organizar las solicitudes de los clientes"
 				],
-				Bio: "Javier tiene 46 años y vive en Motril. Desde hace más de 15 años trabaja por cuenta propia gestionando varios locales comerciales y algunas embarcaciones destinadas al alquiler. Desde pequeño ha estado relacionado con el mar y la pesca, una afición que sigue practicando siempre que tiene tiempo. Le gusta salir a pescar con amigos y familiares, especialmente durante los fines de semana. Su negocio ha crecido durante los últimos años y cada vez recibe más reservas, por lo que busca herramientas que le permitan gestionar mejor los alquileres y mantener toda la información organizada. Aunque utiliza Internet y el móvil habitualmente, no se considera una persona especialmente experta en tecnología.",
+
+				Bio: "Laura tiene 42 años y es propietaria de un restaurante situado en Puerto Marina, Benalmádena. Lleva más de diez años trabajando en el sector de la hostelería y conoce bien las necesidades de los visitantes de la zona. Se encarga tanto de la organización del negocio como de atender a sus clientes. Utiliza Internet y las redes sociales para dar visibilidad a su restaurante, pero le gustaría disponer de una plataforma donde pudiera mantener toda la información de su establecimiento organizada y recibir solicitudes de posibles clientes. Aunque utiliza habitualmente la tecnología, busca herramientas sencillas que no le hagan perder demasiado tiempo.",
 				Tech: [
-					{ Name: "TIC/Internet", Value: 3 },
-					{ Name: "Movil", Value: 4 },
-					{ Name: "RRSS", Value: 3 },
-					{ Name: "Software", Value: 2 }
+					{ Name: "TIC/Internet", Value: 4 },
+					{ Name: "Movil", Value: 5 },
+					{ Name: "RRSS", Value: 4 },
+					{ Name: "Software", Value: 3 }
 					
 				], 
-                Contextos: "Necesita organizar mejor las reservas de sus locales y embarcaciones. También quiere encontrar una forma sencilla de mostrar a los clientes los espacios y barcos disponibles, consultar precios y gestionar las reservas sin tener que responder constantemente llamadas y mensajes.",  
+                Contextos: "Laura necesita una plataforma donde pueda consultar y mantener actualizada la ficha de su restaurante, mostrar sus servicios y gestionar las solicitudes que recibe de los clientes sin depender constantemente de llamadas y mensajes.",  
 				PreferredChannels: [
-					{ Name: "Publicidad Tradicional", Value: 3 },
-					{ Name: "Online & Social Media", Value: 4 },
+					{ Name: "Publicidad Tradicional", Value: 2 },
+					{ Name: "Online & Social Media", Value: 5 },
 					{ Name: "Recomendaciones & sugerencias", Value: 4 },
-					{ Name: "Persona confianza (amigos, boca a boca)", Value: 5 }
+					{ Name: "Persona confianza (amigos, boca a boca)", Value: 4 }
 				]
 			},
 			{	
@@ -82,36 +85,44 @@ angular.module("angular", [])
                 
                 
 				Id: 1,
-				Name: "Monica Suarez",
-				Photo: "woman.png",
-				Quote: "A quotation that captures the essence of this person's personality",
-				Age: 17,
-				Occupation: "Searching for a cure for the Empress",
-				Family: "No parents, only family are the people who raised him.",
-				Location: "The Grassy Plains of Fantasia",
-				Character: "Strong, reliable and fearless.",
+				Name: "Daniel Ruiz",
+				Photo: "man.png",
+				Quote: "Quiero encontrar todo lo que necesito sin tener que buscar en diez sitios diferentes.",
+				Age: 35,
+				Occupation: "Administrativo y aficionado a la navegación y la pesca",
+				Family: "Soltero",
+				Location: "Málaga (Málaga)",
+				Character: "Práctico, curioso, independiente y organizado",
 				PersonalityTraits: [
-					{ Name: "Introvertido/reservado Vs  Extrov/activo ", Value: 3 },
-					{ Name: "Realista/práctico  Vs    Intuición/imaginativo", Value: 3 },
-					{ Name: "Racional/analitico  Vs   Emocional/impulsivo", Value: 2 },
+					{ Name: "Introvertido/reservado Vs  Extrov/activo ", Value: 4 },
+					{ Name: "Realista/práctico  Vs    Intuición/imaginativo", Value: 5 },
+					{ Name: "Racional/analitico  Vs   Emocional/impulsivo", Value: 5 },
 					{ Name: "Flemático/apático  Vs   Colérico/visceral", Value: 2 }
 				], 
-				Goals: ["The goals this user hopes to achieve.", "A task that needs to be completed.", "A life goal to be reached.", "An experience to be felt."],
-				Frustrations: ["The frustrations this user would like to avoid.", "The obstacle that prevents the user from achieving their goals.", "The problems with the solutions already available.", "The product or service which does not currently exist."],
-				Bio: "The bio should be a short paragraph to describe the user journey. It should include some of their history leading up to a current use case. It may be helpful to incorporate information listed across the template and add pertinent details that may have been left out. Highlight factors of the user's personal and professional life that make this user an ideal customer of your product.",
+				Goals: [
+					"Encontrar fácilmente los servicios disponibles en Puerto Marina", 
+					"Comparar establecimientos, precios y características antes de decidir",
+					"Enviar solicitudes de información sin tener que realizar llamadas"],
+
+				Frustrations: [
+					"Tiene que consultar diferentes páginas para encontrar información", 
+					"Algunas webs tienen información desactualizada o poco clara", 
+					"Le resulta complicado comparar diferentes servicios desde un mismo sitio"],
+
+				Bio: "Daniel tiene 35 años y vive en Málaga. Trabaja como administrativo y en su tiempo libre disfruta de la navegación y la pesca. Suele visitar Puerto Marina para disfrutar de sus restaurantes, buscar tiendas especializadas y consultar servicios relacionados con las embarcaciones. Está acostumbrado a utilizar Internet y el móvil para organizar sus actividades. Sin embargo, considera que encontrar información de los diferentes establecimientos y servicios puede resultar complicado, ya que tiene que consultar varias páginas. Por eso busca una plataforma que reúna toda esa información y le permita contactar con las empresas de forma sencilla.",
 				Tech: [
 					{ Name: "TIC/Internet", Value: 5 },
-					{ Name: "Mobile", Value: 3 },
-					{ Name: "RRSS", Value: 3 },
-					{ Name: "Software", Value: 5 }
+					{ Name: "Mobile", Value: 5 },
+					{ Name: "RRSS", Value: 4 },
+					{ Name: "Software", Value: 4 }
 					
 				], 
-                Contextos:   "The goals this user hopes to achieve." ,
+                Contextos: "Daniel necesita una plataforma que reúna los servicios de Puerto Marina. Quiere consultar fichas de establecimientos, conocer sus características, comparar alternativas y enviar solicitudes de información sin tener que visitar diferentes páginas web.",
 				PreferredChannels: [
 					{ Name: "Publicidad Tradicional (Ads)", Value: 5 },
-					{ Name: "Online & Social Media", Value: 2 },
-					{ Name: "Recomendaciones & sugerencias", Value: 2 },
-					{ Name: "Persona confianza (amigos, boca a boca)", Value: 2 }
+					{ Name: "Online & Social Media", Value: 5 },
+					{ Name: "Recomendaciones & sugerencias", Value: 4 },
+					{ Name: "Persona confianza (amigos, boca a boca)", Value: 3 }
 				]
 			}
 		];

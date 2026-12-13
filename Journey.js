@@ -33,56 +33,51 @@ angular.module("angular", [])
                 /*** Cambiar datos             *******/
                 /*************************************/
                 
-				Id: 0,
-				Name: "Javier",
-                Photo: "man.png",
-    
-                /*** PASO #1: INSPIRACION ***/ 
-                goal1: "Le gustaría invertir en su futuro proyecto relacionado con el mar",
-                touch1: "Archivos",
-                feel1: "4",
-                con1: "Los ahorros incrementan muy lentamente y se convierte en un proceso relativamente lento",
+                Id: 0,
+                Name: "Laura Martín",
+                Photo: "woman.png",
+
+                /*** PASO #1: INSPIRACION ***/
+                goal1: "Quiere conseguir nuevos clientes y dar mayor visibilidad a su restaurante en Puerto Marina",
+                touch1: "Restaurante y redes sociales",
+                feel1: "3",
+                con1: "Depende principalmente de clientes habituales y recomendaciones, por lo que le cuesta llegar a nuevos visitantes",
                 ima1: "cartoon-planning.png",
-				
-                /*** PASO #2: DECICION ***/ 
-                goal2: "Piensa en hacer horas extras para conseguir un mejor sueldo",
-                touch2: "Ordenador",
-                feel2: "2",
-                con2: "Se acumula el cansansio con el paso de los días",
-                ima2: "cartoon-PCangry.png",
-                
-                /*** PASO #3: ACTUA ***/ 
-                
-                goal3: "Decide privarse de hacer sus hobbies durante un tiempo para poder ahorrar más dinero",
-                touch3: "Tiempo invertido",
-                feel3: "3",
-                con3: "Se siente bien por el progreso (aunque un poco agobiante)",
+
+                /*** PASO #2: DECISION ***/
+                goal2: "Busca por Internet alguna plataforma donde pueda mostrar su restaurante y sus servicios",
+                touch2: "Ordenador (buscador web)",
+                feel2: "4",
+                con2: "Encuentra diferentes páginas, pero ninguna reúne toda la información que necesita para dar visibilidad a su negocio",
+                ima2: "cartoon-PCtyping.png",
+
+                /*** PASO #3: ACTUA ***/
+                goal3: "Descubre MARINA360 y decide consultar cómo puede incluir su establecimiento",
+                touch3: "Ordenador (MARINA360)",
+                feel3: "5",
+                con3: "Le gusta la idea de reunir los negocios de Puerto Marina en una misma plataforma, aunque necesita familiarizarse con su funcionamiento",
                 ima3: "cartoon-phone.png",
-                
-                /*** PASO #4: OBSERVA ***/ 
-                
-                goal4: "Los amigos le recomiendan una página para escoger alojamientos",
-                touch4: "ordenador",
+
+                /*** PASO #4: OBSERVA ***/
+                goal4: "Consulta las fichas de establecimientos y comprueba qué información puede mostrar de su restaurante",
+                touch4: "Web MARINA360",
                 feel4: "4",
-                con4: "Buscar opciones en el lugar que había seleccionado, viendo precios y distancias, tiene que ver si hay aparcamiento fácil",
+                con4: "Quiere que su ficha incluya información clara, fotografías, descripción y datos de contacto",
                 ima4: "cartoon-PCtyping.png",
-                
-                 /*** PASO #5: ANALIZA ***/ 
-                
-                goal5: "Se encuentra 3 opciones que encajan en sus preferencias",
-                touch5: "móvil (whatsapp)",
-                feel5: "2",
-                con5: "Llama a sus amigos (whatsapp no responen) para ver cual es su preferencia, tienen que reservar rápido por los precios",
-                ima5: "cartoon-phoning.png",
-                
-                
-                /*** PASO #6: CONCLUSION ***/ 
-                
-                goal6: "Consigue reservar, otro año se encarga otro!",
-                touch6: "ordenador",
-                feel6: "3",
-                con6: "algunos amigos no confirmaron por lo que tuvo que seleccionar reserva con posibilidad de cancelación",
-                ima6: "cartoon-resting.png",
+
+                /*** PASO #5: ANALIZA ***/
+                goal5: "Valora cómo presentar su restaurante para que resulte atractivo a los visitantes",
+                touch5: "Ordenador (ficha del establecimiento)",
+                feel5: "3",
+                con5: "Tiene dudas sobre qué información destacar y cómo conseguir que los clientes se interesen por su negocio",
+                ima5: "cartoon-teamthinking.png",
+
+                /*** PASO #6: CONCLUSION ***/
+                goal6: "Consigue tener su restaurante visible en MARINA360 y espera recibir nuevos clientes",
+                touch6: "Web MARINA360",
+                feel6: "5",
+                con6: "Está satisfecha con la visibilidad que ofrece la plataforma, aunque tendrá que mantener la información de su establecimiento actualizada",
+                ima6: "cartoon-resting.png"
                 
 			},
 			{	
@@ -92,55 +87,50 @@ angular.module("angular", [])
                 /*************************************/
                 
 				Id: 1,
-				Name: "Monica Suarez",
-                Photo: "woman.png",
-                
-				 /*** PASO #1: INSPIRACION ***/ 
-                goal1: "Quiere preparar un viaje con su familia para Verano, tiene sólo 15 dias libres",
-                touch1: "agenda",
-                feel1: "5",
-                con1: "Quiere ir a un pais exotico pero que tenga atracciones para niños pequeños",
-                ima1: "cartoon-going.png",
-                
-                /*** PASO #2: DECICION ***/ 
-                goal2: "Ir a una agencia de viajes, y decirle sus preferencias y planes",
-                touch2: "Servicio (agencia)",
-                feel2: "4",
-                con2: "Tiene que desplazarse a agencia, explica su intenciones, le llamaran porque no hay nada interesante",
-                ima2: "cartoon-teamthinking.png",
-                
-                /*** PASO #3: ACTUA ***/ 
-                
-                goal3: "Le llaman a los pocos días con un viaje que no le convence",
-                touch3: "Móvil (llamada)",
-                feel3: "2",
-                con3: "Piensa que ha perdido el tiempo",
-                ima3: "cartoon-phoningangry.png",
-                
-                /*** PASO #4: OBSERVA ***/ 
-                
-                goal4: "Busca una oferta en hoteles cerca de playa y con parque atracciones",
-                touch4: "Móvil (webapp)",
-                feel4: "2",
-                con4: "No hay mucha información del alojamiento ni de lo que hay alrededor, aunque el precio está bien, va por la calle por lo que está incómoda",
-                ima4: "cartoon-phone-street.png",
-                
-                 /*** PASO #5: ANALIZA ***/ 
-                
-                goal5: "Reserva a traves de la aplicación ",
-                touch5: "Móvil (webapp)",
-                feel5: "3",
-                con5: "Le pide muchos datos y le resulta incómodo completar formulario",
-                ima5: "cartoon-phone-sitting.png",
+                Name: "Daniel Ruiz",
+                Photo: "man.png",
 
-                
-                /*** PASO #6: CONCLUSION ***/ 
-                
-                goal6: "Consiguie reservar para vacaciones pero no era lo que tenía en mente",
-                touch6: "Ordenador (reserva OK)",
-                feel6: "2",
-                con6: "Tendrá que buscar más información del lugar para ver que actividades ofrece y donde aparacar!",
-                ima6: "cartoon-PChard.png",
+                /*** PASO #1: INSPIRACION ***/
+                goal1: "Quiere organizar una visita a Puerto Marina y encontrar servicios relacionados con la navegación y la pesca",
+                touch1: "Agenda y recomendaciones de amigos",
+                feel1: "5",
+                con1: "No sabe qué establecimientos ofrecen los servicios que necesita ni dónde encontrar toda esa información",
+                ima1: "cartoon-going.png",
+
+                /*** PASO #2: DECISION ***/
+                goal2: "Decide buscar por Internet establecimientos y servicios disponibles en Puerto Marina",
+                touch2: "Móvil (buscador web)",
+                feel2: "4",
+                con2: "Tiene que consultar diferentes páginas y redes sociales para encontrar información sobre cada negocio",
+                ima2: "cartoon-phone.png",
+
+                /*** PASO #3: ACTUA ***/
+                goal3: "Encuentra MARINA360 y entra para consultar los servicios disponibles",
+                touch3: "Móvil (web MARINA360)",
+                feel3: "5",
+                con3: "Le resulta interesante encontrar diferentes servicios en una misma plataforma, aunque todavía no conoce todas sus opciones",
+                ima3: "cartoon-phone-sitting.png",
+
+                /*** PASO #4: OBSERVA ***/
+                goal4: "Explora las categorías y consulta las fichas de los establecimientos que le interesan",
+                touch4: "Móvil (categorías y fichas)",
+                feel4: "4",
+                con4: "Necesita encontrar rápidamente los datos de contacto, características y precios de los servicios",
+                ima4: "cartoon-phone-street.png",
+
+                /*** PASO #5: ANALIZA ***/
+                goal5: "Compara varias opciones y decide qué establecimiento se adapta mejor a sus necesidades",
+                touch5: "Móvil (fichas de establecimientos)",
+                feel5: "4",
+                con5: "Algunos establecimientos pueden ofrecer información más completa que otros, lo que dificulta la comparación",
+                ima5: "cartoon-teamthinking.png",
+
+                /*** PASO #6: CONCLUSION ***/
+                goal6: "Encuentra el establecimiento que buscaba y utiliza sus datos de contacto para solicitar información",
+                touch6: "Móvil (MARINA360 y contacto)",
+                feel6: "5",
+                con6: "Consigue encontrar lo que necesitaba sin consultar tantas páginas diferentes, aunque la respuesta final depende del establecimiento",
+                ima6: "cartoon-resting.png"
                 
                 
                 
